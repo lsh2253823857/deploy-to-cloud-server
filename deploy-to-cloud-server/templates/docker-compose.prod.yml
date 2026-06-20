@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  APP_SERVICE:
+    image: APP_IMAGE:deploy
+    container_name: APP_CONTAINER
+    ports:
+      - 'APP_PORT:APP_PORT'
+    environment:
+      - NODE_ENV=production
+      - HOSTNAME=0.0.0.0
+      - PORT=APP_PORT
+    volumes:
+      - ./PATH_TO_ENV:/app/PATH_TO_ENV:ro
+      - ./PATH_TO_DATA:/app/PATH_TO_DATA
+    restart: unless-stopped
+
+# 替换占位符：
+#   APP_SERVICE    - compose 服务名
+#   APP_IMAGE      - 镜像名（与 deploy 脚本 IMAGE 一致）
+#   APP_CONTAINER  - 容器名
+#   APP_PORT       - 端口
+#   PATH_TO_ENV    - .env 宿主机路径
+#   PATH_TO_DATA   - 持久化数据路径（可多加几行 volumes）
