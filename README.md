@@ -22,13 +22,6 @@
 
 Agent 会读取 SKILL.md，按流程：探测服务器 → 准备 Dockerfile/脚本 → 本机构建上传 → 写维护文档。
 
-## 参考案例
-
-`D:\model\粉丝福利` 是此 skill 的首个完整落地项目：
-
-- `scripts/deploy-local-docker.js`
-- `docker-compose.prod.yml`
-- `docs/云服务器部署维护记录.md`
 
 ## 核心流程（摘要）
 
