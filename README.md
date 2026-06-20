@@ -1,6 +1,6 @@
 # deploy-to-cloud-server
 
-将本地项目部署到 Linux 云服务器的 Cursor Agent Skill。
+将本地项目部署到 Linux 云服务器的 Agent Skill。
 
 ## 内容
 
@@ -10,16 +10,6 @@
 | [reference.md](deploy-to-cloud-server/reference.md) | 策略选择、踩坑、运维参考 |
 | [templates/](deploy-to-cloud-server/templates/) | 可复制的 Dockerfile、compose、部署脚本模板 |
 
-## 安装到 Cursor
-
-复制整个 `deploy-to-cloud-server` 文件夹到 Cursor skills 目录：
-
-```powershell
-# 个人 skill（所有项目可用）
-Copy-Item -Recurse "D:\model\新建文件夹\deploy-to-cloud-server" "$env:USERPROFILE\.cursor\skills\deploy-to-cloud-server"
-
-# 或项目 skill（仅当前仓库）
-Copy-Item -Recurse "D:\model\新建文件夹\deploy-to-cloud-server" "<项目>/.cursor/skills/deploy-to-cloud-server"
 ```
 
 ## 使用方式
